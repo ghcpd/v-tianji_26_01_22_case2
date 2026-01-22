@@ -1,0 +1,188 @@
+.borrowing-history {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.borrowing-history h2 {
+  font-size: 2rem;
+  margin: 0 0 32px 0;
+  color: #333;
+}
+
+.history-section {
+  margin-bottom: 40px;
+}
+
+.history-section h3 {
+  font-size: 1.5rem;
+  margin: 0 0 20px 0;
+  color: #555;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #007bff;
+}
+
+.history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.history-card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  display: flex;
+  gap: 20px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.history-card:hover {
+  transform: translateX(4px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.history-card.active {
+  border-left: 4px solid #007bff;
+}
+
+.history-card.returned {
+  border-left: 4px solid #6c757d;
+  opacity: 0.9;
+}
+
+.history-card-image {
+  flex-shrink: 0;
+  width: 100px;
+  height: 150px;
+  overflow: hidden;
+  border-radius: 4px;
+}
+
+.history-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.history-card-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.history-card-content h4 {
+  font-size: 1.2rem;
+  margin: 0 0 4px 0;
+  color: #333;
+}
+
+.history-card-author {
+  font-size: 0.95rem;
+  color: #666;
+  margin: 0 0 4px 0;
+}
+
+.history-card-category {
+  font-size: 0.85rem;
+  color: #007bff;
+  font-weight: 500;
+  margin: 0 0 16px 0;
+}
+
+.history-card-dates {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-bottom: 12px;
+}
+
+.date-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.date-label {
+  font-size: 0.8rem;
+  color: #888;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.date-value {
+  font-size: 0.95rem;
+  color: #333;
+  font-weight: 500;
+}
+
+.date-value.overdue {
+  color: #dc3545;
+  font-weight: 600;
+}
+
+.history-card-status {
+  margin-top: auto;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.status-active {
+  background: #d1ecf1;
+  color: #0c5460;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  color: #666;
+}
+
+.empty-state h3 {
+  font-size: 1.5rem;
+  margin: 0 0 12px 0;
+  color: #333;
+}
+
+.empty-state p {
+  margin: 0;
+  font-size: 1rem;
+}
+
+@media (max-width: 768px) {
+  .borrowing-history {
+    padding: 16px;
+  }
+
+  .borrowing-history h2 {
+    font-size: 1.5rem;
+    margin-bottom: 24px;
+  }
+
+  .history-section h3 {
+    font-size: 1.2rem;
+  }
+
+  .history-card {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .history-card-image {
+    width: 100%;
+    max-width: 150px;
+    height: 200px;
+    margin: 0 auto;
+  }
+
+  .history-card-dates {
+    gap: 16px;
+  }
+}
