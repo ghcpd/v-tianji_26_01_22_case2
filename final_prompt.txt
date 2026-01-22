@@ -1,0 +1,33 @@
+Prompt
+You are asked to design and implement a frontend-only web application for a digital library system.
+
+User goal:
+Users should be able to search for books, borrow and return e-books, view their borrowing history, and receive personalized recommendations based on their reading preferences.
+
+Requirements:
+- The application should be fully frontend-only and use mock or in-memory data (no backend required).
+- Use either React or Vue (your choice) to build a modern, interactive, and visually clear interface.
+- Implement a clean component structure that separates concerns such as book search, book details, borrowing actions, history tracking, and recommendations.
+- Support core interactions:
+  - Searching for books by title, author, or category.
+  - Borrowing and returning books with appropriate state updates.
+  - Viewing a borrowing history page.
+  - Displaying recommendations based on past borrows (simple mock logic is fine).
+
+Non-functional considerations:
+- The UI should provide clear visual feedback for user actions.
+- Handle empty states (e.g., no search results, no borrowing history) gracefully.
+- Design should be responsive and usable on both desktop and mobile screens.
+- Focus on user experience and clarity rather than external styling frameworks.
+
+Testing expectations:
+Generate full unit test coverage that verifies core UI logic, interactions, and state transitions.
+
+All tests must be executed and pass successfully.
+
+Deliverables:
+- Project folder structure.
+- Key source code files implementing the UI and interactions.
+- Test files illustrating the testing strategy.
+- A brief explanation of how the project would be run locally (install, test, start).
+- A short summary describing design decisions and trade-offs.

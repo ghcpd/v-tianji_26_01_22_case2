@@ -1,0 +1,88 @@
+.recommendations-page {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.recommendations-page .page-header {
+  text-align: center;
+  padding: 1rem 0;
+}
+
+.recommendations-page .page-header h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--text-color);
+  margin: 0 0 0.5rem;
+}
+
+.recommendations-page .page-header p {
+  font-size: 1.125rem;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.recommendation-insight {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.25rem 1.5rem;
+  background: linear-gradient(135deg, var(--primary-light), var(--card-bg));
+  border-radius: 12px;
+  border: 1px solid var(--primary-color);
+}
+
+.insight-icon {
+  width: 32px;
+  height: 32px;
+  color: var(--primary-color);
+  flex-shrink: 0;
+}
+
+.recommendation-insight p {
+  margin: 0;
+  font-size: 1rem;
+  color: var(--text-color);
+}
+
+.recommendations-section {
+  min-height: 200px;
+}
+
+.getting-started-tip {
+  padding: 1.5rem;
+  background: var(--card-bg);
+  border-radius: 12px;
+  border-left: 4px solid var(--primary-color);
+  box-shadow: var(--shadow-sm);
+}
+
+.getting-started-tip h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1rem;
+  color: var(--text-color);
+}
+
+.getting-started-tip p {
+  margin: 0;
+  font-size: 0.9375rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+@media (max-width: 640px) {
+  .recommendations-page .page-header h1 {
+    font-size: 1.5rem;
+  }
+
+  .recommendation-insight {
+    flex-direction: column;
+    text-align: center;
+    padding: 1rem;
+  }
+
+  .insight-icon {
+    width: 40px;
+    height: 40px;
+  }
+}

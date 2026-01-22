@@ -1,0 +1,99 @@
+.my-books-page {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.my-books-page .page-header {
+  text-align: center;
+  padding: 1rem 0;
+}
+
+.my-books-page .page-header h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--text-color);
+  margin: 0 0 0.5rem;
+}
+
+.my-books-page .page-header p {
+  font-size: 1.125rem;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.my-books-page .empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem 2rem;
+  text-align: center;
+  background: var(--card-bg);
+  border-radius: 12px;
+  border: 2px dashed var(--border-color);
+}
+
+.my-books-page .empty-icon {
+  width: 80px;
+  height: 80px;
+  color: var(--text-muted);
+  margin-bottom: 1.5rem;
+}
+
+.my-books-page .empty-state h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--text-color);
+  margin: 0 0 0.5rem;
+}
+
+.my-books-page .empty-state p {
+  font-size: 1rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.borrowed-summary {
+  margin-bottom: 1rem;
+}
+
+.borrowed-count {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+.borrowed-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.borrowed-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.borrow-info {
+  margin-top: 0.75rem;
+  padding: 0.75rem;
+  background: var(--primary-light);
+  border-radius: 8px;
+  text-align: center;
+}
+
+.borrow-date {
+  font-size: 0.875rem;
+  color: var(--primary-color);
+  font-weight: 500;
+}
+
+@media (max-width: 640px) {
+  .my-books-page .page-header h1 {
+    font-size: 1.5rem;
+  }
+
+  .borrowed-list {
+    grid-template-columns: 1fr;
+  }
+}
